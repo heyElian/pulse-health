@@ -32,8 +32,8 @@
 | 全天节律多轨对比 | 耳机听歌时长与声景 |
 | --- | --- |
 | ![全天节律多轨对比](docs/screenshots/rhythm.jpg) | ![耳机听歌时长与声景](docs/screenshots/headphone.jpg) |
-| **心电波形与 R-R 卡尺** | **体能训练与 GPX 轨迹** |
-| ![心电波形与 R-R 卡尺](docs/screenshots/ecg.jpg) | ![体能训练与 GPX 轨迹](docs/screenshots/workouts.jpg) |
+| **心电波形与 R-R 卡尺** | **睡眠分期与年度日历** |
+| ![心电波形与 R-R 卡尺](docs/screenshots/ecg.jpg) | ![睡眠分期与年度日历](docs/screenshots/sleep.jpg) |
 
 ## 使用方法
 
